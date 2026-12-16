@@ -25,12 +25,25 @@ Academic group project completed in Year 2, Semester 1 for IT2011 – Artificial
 
 ## Dataset
 
-The project owner has stated that the dataset was obtained online, that all records and identifiers are synthetic, and that permission to share the dataset publicly has been confirmed. The original CSV is included as supplied. Add the original dataset webpage, publisher/author, download date, and licence or redistribution terms here so readers can verify and cite the source:
 
-- **Dataset source:** [Add original URL]
-- **Licence / redistribution terms:** [Add licence name or source permission details]
+## Dataset
 
-Do not replace the synthetic records with real patient information. If the source's redistribution terms do not permit redistribution, remove the CSV and provide the official source link and download instructions instead.
+**Dataset Name:** Stroke Prediction Dataset
+
+**Original Source:** Kaggle – Incribo
+
+**Dataset URL:** https://www.kaggle.com/datasets/teamincribo/stroke-prediction
+
+**Dataset Type:** Synthetic data (as identified by the project team).
+
+**Purpose:** Used for academic machine learning experiments, data preprocessing, model training and evaluation.
+
+**Attribution:** Credit to Incribo for the original dataset.
+
+**Dataset Licence:** Refer to the licence displayed on the original Kaggle dataset page. Verify redistribution rights before making the repository public.
+
+**Download Date:** [Enter your actual download date]
+
 
 ## Preliminary evaluation note
 
