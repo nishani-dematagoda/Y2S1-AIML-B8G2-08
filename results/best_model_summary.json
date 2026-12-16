@@ -1,0 +1,17 @@
+{
+  "best_model": "KNN",
+  "best_parameters": {
+    "classifier__n_neighbors": 5,
+    "classifier__weights": "uniform"
+  },
+  "metrics": {
+    "Model": "KNN",
+    "Validation_ROC_AUC": 0.5102115381992791,
+    "Test_Accuracy": 0.48833333333333334,
+    "Test_Precision": 0.48600682593856653,
+    "Test_Recall": 0.47657295850066933,
+    "Test_F1": 0.48124366339979724,
+    "Test_ROC_AUC": 0.4944212440732385,
+    "Training_Time_Sec": 53.07845449447632
+  }
+}
