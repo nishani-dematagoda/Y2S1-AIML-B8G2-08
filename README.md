@@ -18,7 +18,7 @@ The project implements a complete machine learning workflow, including data clea
 **Academic Project Details**
 
 - Institution: Sri Lanka Institute of Information Technology (SLIIT)
-- Module: IT2011 – Artificial Intelligence
+- Module: IT2011 – Artificial Intelligence and Machine Learning
 - Academic Year: 2026
 - Year/Semester: Year 2, Semester 1
 - Batch: WD.IT.08.02
