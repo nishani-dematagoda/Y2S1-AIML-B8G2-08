@@ -11,7 +11,7 @@ Academic group project completed in Year 2, Semester 1 for IT2011 – Artificial
 - `backend_api.py` – Flask API for the prototype application.
 - `index.html`, `app.js`, `styles.css` – browser interface.
 - `start_app.bat` – Windows launcher.
-- `results/six_model_comparison.csv` – preliminary model comparison exported from the notebook run.
+- `six_model_comparison.csv` – preliminary model comparison exported from the notebook run.
 - `stroke_prediction_dataset.csv` – original dataset supplied for the academic project.
 
 ## Models explored
