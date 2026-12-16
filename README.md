@@ -9,7 +9,7 @@
 
 ## 1. Project Overview
 
-This project was developed as part of **IT2011 – Artificial Intelligence**, Year 2 Semester 1 (2026), at the Sri Lanka Institute of Information Technology (SLIIT).
+This project was developed as part of **IT2011 – Artificial Intelligence and Machine Learning**, Year 2 Semester 1 (2026), at the Sri Lanka Institute of Information Technology (SLIIT).
 
 The main objective is to develop and evaluate machine learning classification models to predict stroke diagnosis using clinical, demographic, and lifestyle-related features.
 
