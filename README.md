@@ -504,6 +504,6 @@ The most important lesson from this project is that **high-quality data is essen
 
 **Developed as an academic group project at Sri Lanka Institute of Information Technology (SLIIT).**
 
-**Module:** IT2011 – Artificial Intelligence
+**Module:** IT2011 – Artificial Intelligence and Machine Learning
 
 **Group:** 2026-Y2-S1-MLB-B8G2-08
