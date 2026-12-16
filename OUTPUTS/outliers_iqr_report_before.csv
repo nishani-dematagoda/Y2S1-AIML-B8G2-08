@@ -1,0 +1,16 @@
+stage,feature,Q1,Q3,IQR,lower_bound,upper_bound,outlier_count,outlier_percentage,valid_values,outliers_removed,rows_in_dataset,outlier_handling_applied,note
+before_outlier_handling,Average Glucose Level,94.5175,164.5925,70.075,-10.595,269.705,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Stress Levels,2.54,7.52,4.98,-4.93,14.99,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Body Mass Index (BMI),21.16,33.72,12.56,2.32,52.56,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Cholesterol_Ratio,1.671233,3.033333,1.3621,-0.371918,5.076484,363,2.42,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,LDL,92.0,158.0,66.0,-7.0,257.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Age,36.0,72.0,36.0,-18.0,126.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,MAP,92.0,111.0,19.0,63.5,139.5,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Pulse_Pressure,27.0,73.0,46.0,-42.0,142.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Systolic_BP,112.0,158.0,46.0,43.0,227.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,HDL,42.0,68.0,26.0,3.0,107.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Diastolic_BP,72.0,98.0,26.0,33.0,137.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Symptom_Count,1.0,3.0,2.0,-2.0,6.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Alcohol Intake,1.0,2.0,1.0,-0.5,3.5,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Smoking Status,0.0,2.0,2.0,-3.0,5.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.
+before_outlier_handling,Physical Activity,0.0,2.0,2.0,-3.0,5.0,0,0.0,15000,0,15000,False,IQR bounds calculated; notebook does not remove or cap outliers.

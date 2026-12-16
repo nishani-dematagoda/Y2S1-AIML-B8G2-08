@@ -1,0 +1,8 @@
+column,strategy,unique,mapping_or_transformation,missing_values_filled,notes
+Alcohol Intake,Ordinal mapping,4,"{""Never"": 0, ""Rarely"": 1, ""Social Drinker"": 2, ""Frequent Drinker"": 3}",0,Codes follow the mapping used in the uploaded notebook.
+Smoking Status,Ordinal mapping,3,"{""Non-smoker"": 0, ""Formerly Smoked"": 1, ""Currently Smokes"": 2}",0,Codes follow the mapping used in the uploaded notebook.
+Physical Activity,Ordinal mapping,3,"{""Low"": 0, ""Moderate"": 1, ""High"": 2}",0,Codes follow the mapping used in the uploaded notebook.
+Diagnosis,Target label mapping,2,"{""No Stroke"": 0, ""Stroke"": 1}",0,"Target variable: No Stroke=0, Stroke=1."
+Symptoms,Missing-value fill + symptom count,5786,Missing -> 'No Symptoms'; count distinct comma-separated symptom labels,2500,Creates the numerical feature Symptom_Count; it is not one-hot encoded.
+Blood Pressure Levels,String parsing / feature engineering,4458,Split 'systolic/diastolic' into Systolic_BP and Diastolic_BP; derive Pulse_Pressure and MAP,0,No categorical encoding is applied.
+Cholesterol Levels,String parsing / feature engineering,5952,Extract HDL and LDL; derive Cholesterol_Ratio = LDL / HDL,0,No categorical encoding is applied.
