@@ -1,4 +1,4 @@
-# 🧠 Stroke Risk Prediction Using Machine Learning
+# Stroke Risk Prediction Using Machine Learning
 
 ## Project Overview
 
